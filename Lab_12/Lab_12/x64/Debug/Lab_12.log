@@ -1,0 +1,24 @@
+﻿  AreaFunctions.cpp
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.h(6,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'AreaFunctions.cpp')
+  
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.h(7,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'AreaFunctions.cpp')
+  
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.cpp(16,5): warning C4297: 'area2': function assumed not to throw an exception but does
+      E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.cpp(16,5):
+      __declspec(nothrow), throw(), noexcept(true), or noexcept was specified on the function
+  
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.cpp(19,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.cpp(23,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  Exceptions.cpp
+  Lab_12.cpp
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.h(6,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Lab_12.cpp')
+  
+E:\VS\C++\ФФМЕІТ\ООП\Lab_12\Lab_12\AreaFunctions.h(7,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Lab_12.cpp')
+  
+  TerminateHandlers.cpp
+  Generating Code...
+  Lab_12.vcxproj -> E:\VS\C++\ФФМЕІТ\ООП\Lab_12\x64\Debug\Lab_12.exe
